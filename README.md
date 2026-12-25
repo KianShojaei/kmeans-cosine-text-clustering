@@ -26,7 +26,10 @@
 
 ---
 
+
 ## 🎥 ویدیوی دموی محیط برنامه (Project Demo Video)
+https://github.com/user-attachments/assets/d5684cc2-fade-44cc-b871-827c262ed372
+
 
 <div align="center">
   <video src="https://github.com/KianShojaei/kmeans-cosine-text-clustering/raw/main/Video/demo.mp4" width="95%" controls autoplay loop muted></video>

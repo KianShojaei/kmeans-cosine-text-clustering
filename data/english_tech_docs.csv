@@ -1,0 +1,10 @@
+Text,Topic
+"Machine learning models and deep neural networks improve image classification accuracy",AI_ML
+"Supervised learning algorithms such as decision trees and random forests classify tabular data",AI_ML
+"Natural language processing uses word embeddings and transformers to understand text meaning",AI_ML
+"Relational databases store structured tables and execute SQL queries with ACID transactions",Databases
+"Indexing B-trees and query optimization speed up search performance in database management systems",Databases
+"Distributed NoSQL databases replicate partitions across cluster nodes for high availability",Databases
+"Network firewalls and encryption protocols protect servers against cyber attacks and malware",Security
+"Public key cryptography and digital signatures verify identity in secure web communication",Security
+"Intrusion detection systems monitor network traffic for suspicious packets and unauthorized access",Security
